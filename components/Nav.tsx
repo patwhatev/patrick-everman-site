@@ -7,27 +7,27 @@ export default function Nav() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-sm border-b border-gray-100">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-background/90 backdrop-blur-sm border-b border-border">
       <nav
         className="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between"
         aria-label="Main navigation"
       >
         <Link
           href="/"
-          className="font-semibold text-gray-900 hover:text-accent transition-colors"
+          className="font-semibold text-stone-900 hover:text-accent transition-colors"
         >
           Patrick Everman
         </Link>
 
         {/* Desktop nav */}
-        <ul className="hidden md:flex items-center gap-8 text-sm font-medium text-gray-600">
+        <ul className="hidden md:flex items-center gap-8 text-sm font-medium text-stone-500">
           <li>
-            <Link href="/about" className="hover:text-gray-900 transition-colors">
+            <Link href="/about" className="hover:text-stone-900 transition-colors">
               About
             </Link>
           </li>
           <li>
-            <Link href="/contact" className="hover:text-gray-900 transition-colors">
+            <Link href="/contact" className="hover:text-stone-900 transition-colors">
               Contact
             </Link>
           </li>
@@ -45,7 +45,7 @@ export default function Nav() {
 
         {/* Mobile hamburger */}
         <button
-          className="md:hidden p-2 text-gray-600 hover:text-gray-900 transition-colors"
+          className="md:hidden p-2 text-stone-500 hover:text-stone-900 transition-colors"
           onClick={() => setOpen(!open)}
           aria-expanded={open}
           aria-controls="mobile-menu"
@@ -65,12 +65,12 @@ export default function Nav() {
       {open && (
         <div
           id="mobile-menu"
-          className="md:hidden border-t border-gray-100 bg-white px-6 py-4 flex flex-col gap-4 text-sm font-medium"
+          className="md:hidden border-t border-border bg-background px-6 py-4 flex flex-col gap-4 text-sm font-medium"
         >
-          <Link href="/about" onClick={() => setOpen(false)} className="text-gray-600 hover:text-gray-900">
+          <Link href="/about" onClick={() => setOpen(false)} className="text-stone-600 hover:text-stone-900">
             About
           </Link>
-          <Link href="/contact" onClick={() => setOpen(false)} className="text-gray-600 hover:text-gray-900">
+          <Link href="/contact" onClick={() => setOpen(false)} className="text-stone-600 hover:text-stone-900">
             Contact
           </Link>
           <a

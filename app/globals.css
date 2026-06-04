@@ -1,16 +1,23 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-fraunces), Georgia, serif;
 
-  /* Accent palette — swap these two values when style preferences arrive */
-  --color-accent: #2563eb;
-  --color-accent-dark: #1d4ed8;
+  /* Option A — The Forest Scholar */
+  --color-background: #F8F6F2;
+  --color-accent: #2D6A4F;
+  --color-accent-dark: #1B4332;
+  --color-border: #E7E5E4;
 }
 
 @layer base {
   html {
     scroll-behavior: smooth;
+  }
+
+  h1 {
+    font-family: var(--font-heading);
   }
 
   *:focus-visible {
