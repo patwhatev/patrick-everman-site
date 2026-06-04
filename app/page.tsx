@@ -100,7 +100,7 @@ export default function SplashPage() {
           {/* Headshot */}
           <div className="shrink-0">
             <Image
-              src="/pat.png"
+              src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/pat.png`}
               alt="Patrick Everman, Quality Engineering Senior Manager"
               width={320}
               height={420}

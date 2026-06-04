@@ -156,7 +156,7 @@ export default function AboutPage() {
         {/* Artistic photo */}
         <div className="shrink-0 sm:w-48 lg:w-56 self-stretch">
           <Image
-            src="/pat-2.png"
+            src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/pat-2.png`}
             alt="Patrick Everman"
             width={224}
             height={320}
