@@ -81,7 +81,7 @@ export default function SplashPage() {
                 About Me
               </Link>
               <a
-                href="/Patrick_Everman_Resume_Jun.pdf"
+                href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/Patrick_Everman_Resume_Jun.pdf`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-6 py-3 border border-gray-200 text-gray-700 rounded-lg font-medium hover:border-gray-400 hover:text-gray-900 transition-colors"

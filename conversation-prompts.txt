@@ -1,0 +1,173 @@
+PROMPTS — Patrick Everman Personal Site Session
+================================================
+
+[1]
+chat
+
+[2]
+Personal Website Prompt
+
+I would like to create a new personal website to include when applying for jobs. This website should use a modern stack and impress ATS parsers who fetch and analyze the site, as well as be visually pleasing on mobile and desktop browsers. It should be supported by Edge, Safari, and Chrome. It should showcase my skills as an engineer and engineering manager and offer my contact information for further inquiry. I would like for the site to be structured by : Splash page, about page, and contact page.
+
+You are an expert project manager who will define and consult with an expert FE engineer - the FE expert will advise on the tech stack and initial design and you will create the tasks for the FE expert to complete, we will also have an ATS-parsing/recruiting expert who will analyze and refine the site's content to ensure we have delivered an impressive site. Let's get started with planning and once a repository is created, I will provide my resume, photograph, and style details so we can have everything up to specifications
+
+[3]
+Cool, yes let's prop up the intial project
+
+[4]
+ok keep going, just needed to check that personal-site was net-new and not altering a previously existing repo
+
+[5]
+I have moved my resume into /public - please parse it, update and then provide a list of questions/todos that i need to fill in so i can provide them to you (let's focus on text/content only)
+
+[6]
+ 1. Positioning statement (Splash hero)
+  The draft reads: "I build and lead quality engineering organizations that eliminate defect escape..."
+  Does that resonate, or would you frame it differently? Also: are you targeting QE leadership roles only,
+  or are you open to broader Engineering Manager roles outside of QE?
+
+I'd like to stick within QE / Incident Management / Product Support / Defect Reduction
+
+  2. Prior roles (page 2 of resume)
+  I can only render page 1. Please paste the text of your earlier experience. I need for each role:
+  - Company name
+  - Title
+  - Start/end dates
+  - 3 bullet points (or I can draft from raw notes)
+
+Here is the full text: TECHNICAL SKILLS
+Languages: Python, JavaScript, TypeScript, SQL, HTML, CSS
+Testing Frameworks: pytest, Jest, Playwright, Cypress, WebdriverIO, Detox, Appium
+Frontend: React, Angular
+Infrastructure: Kubernetes, GCP, AWS
+Databases: MongoDB, MySQL
+Tools: gcloud, Helm, Cypress, MongoDB, ElasticSearch, Atlassian Suite, Sonarqube, Github, Bamboo, CircleCI, Swagger, Postman/Newman Pagerduty, Gitlab/
+MMaetnhaogdeomloengti,e TsD: DDe, vBoDpDs, Agile, SDLC, SCRUM, Test Automation, Performance Testing, Release
+PROFESSIONAL EXPERIENCE
+WUNDERKIND Quality Engineering Senior Manager | May 2018- Aug 2025
+Achievements
+• Scaled from a team of one to a department of 18
+• Expanded initial suite of ~150 e2e tests into >5,000 Unit, API, Integration, e2e, and Load Tests
+• Introduced Incident Management practices - trained and led a team of 8
+• Cut department vendor spend by >80% (95k -> 19k) while improving E2E test execution time by 35% and
+reducing flake-rate by 40%
+• Led Incident Management in GDPR, ISO, and SOC II Compliance audits / DRBC scenarios
+• Self-started an AI Steering Committee to help ensure consistency and quality in output from AI tooling
+Mission
+• Build self-service testing tools that drastically reduce inefficiencies in the SDLC (false positives, true
+positives, triage time, defect escape rate)
+• Understand, document, and educate stakeholders on the costs and benefits of various test
+approaches
+• Develop and staff a multi-team quality engineering department
+• Strategize, execute, and report on a weekly/sprint/monthly/quarterly/annual basis
+• Expand into broader defect control: incident management, seeding and teardown, graduated rollouts
+PATRICK EVERMAN QE Senior Manager
+everman.patrick@gmail.com | 413-376-8701
+CORE COMPETENCIES
+• 7 Years of Strategic leadership & team management (onshore and offshore) || 10 years in Engineering
+• Scalable and reliable test framework planning & design
+• Cross-functional mentorship and development
+• Process improvement & optimization
+• Comprehensive technical documentation
+
+
+  3. Education
+  Degree, institution, and year.
+
+Eastern washington university, BA : Philosophy w/ Minor in Japanese, 2009-2013
+
+  4. Bio narrative (About page)
+  ~150 words, first person. Suggested arc:
+  - How did you start in engineering / QE?
+I got my start in QE from the bottom up, initially working at Squarespace as a Customer Support Specialist, then a Social Media Support Specialist, then hosting their IRL workshops and helping real customers build sites, then I began coding my own tooling to help make my role easier as engineers were busy fixing frontend/product issues, the CS tooling was oft-neglected. this caught the eye of the head of engineering at squarespace, who liked my work but suggested i go through standard change processes. the head of QA at squarespace offered me a position in QE contingent on me finishing a backend web dev course - after I completed that course I quickly became the authority on the testing platforms and bridged gaps between product engineering and our teams, making comms smoother, allowing for more conversations from QE and product, and getting our testing cycles faster and false-positive rates down. the QE team was still structured under the Customer Support umbrella and I advocated for my team to be included in the Engineering umbrella, upon myself and the rest of the team passing the official squarespace engineering code challenges required for employment in eng, we all got reclassified and our salaries and stock options improved - a massive win.
+
+  - What specifically prompted the move into management (not "growth" — the real story)?
+  - What makes your dual IC+EM background distinctive?
+  - What types of problems or environments energize you?
+Once QE was moved to engineering at squarespace, I started to look at my skillset differently, and wanted some new challenges so I started looking around - I found BounceExchange (which would later become Wunderkind) and they needed a ground-up reboot of their e2e test suite, and had zero API or unit tests - nothing was organized. I was the first QE, and quickly brought in a senior manual tester to help write tests - I got a manger who then brought in another senior engineer and when our manager stepped down, he took the reigns and quickly scaled up operations to include 15 more employees - during the search for managers to help cover all 17 of us, a colleague questioned why i didn't want to become a manager - i had never considered this idea and decided to apply and was given the opportunity. after covid, a large portion of our staff was cut and i became the senior manager with 2 managers beneath me - i ran this crew from 2020-2025 and my skills as a manager were constantly sharpened by keeping comms tight and open around what can be improved and how we can move forward as a team.
+
+having deep IC experience allowed for the team to trust me and i could get my hands dirty to advise or fix blockers that the team encountered - i could also put out any major fires that occurred.
+
+i am energized by diplomatic, democratic, thoughtful teams that are invested in thinking critically and wisely before moving forward - people that want to develop their careers while also making meaningful personal connections - people who want to engage socially and creating an environment where open critique and celebration is part of our day to day
+
+  5. LinkedIn URL
+  Your full LinkedIn profile URL (the vanity URL, e.g. linkedin.com/in/patrickeverman).
+
+https://www.linkedin.com/in/patrick-everman/
+
+  6. GitHub URL
+  Your GitHub username/profile URL.
+
+https://github.com/patwhatev
+
+  7. Location
+  City and state, and your remote/hybrid/relocation preference.
+
+NYC, NY - down for local, remote, hybrid, and would relocate to japan, france, seattle, vancouver BC, montreal
+
+  8. Role preferences (for Contact and CTA strip)
+  What specific titles are you targeting? e.g. "Director of Quality Engineering, VP Engineering, Senior QE
+  Manager, Staff QE Engineer" — being specific here is high-signal to recruiters.
+
+I'd be director of QE, QE senior manager, head of QE, staff QE eng, also down to do consulting
+
+  9. Domain name
+  Do you own patrickeverman.com or similar? If not, we should register one before launch.
+
+i'll find one later
+
+  10. Formspree
+  Sign up at formspree.io and send me the form ID (looks like xabcd1234) so the contact form routes to
+  your inbox.
+
+i'll also do this later
+
+Also: Let's massage the content on the site so it's not a direct mirror of my resume - it should reinforce what is there, make it easier to stand out visually as far as what my strengths are, and extend upon the qualities that make me an exemplary manager/employee
+
+[7]
+I have moved two images (titled pat and pat-2) in the public folder.
+
+squarespace started in December 2013, ended in Apr 2018
+
+let's include an image on the splash page (pat) and pat-2 on the about page
+
+[8]
+let's use this image for the favicon: https://img.icons8.com/ios_filled/1200/p.jpg - here is my formspree endpoint, does this work? https://formspree.io/f/mvzngooz
+
+[9]
+there is no submit button for the form on my site - did you miss that?
+
+[10]
+the submit button is white on white - perhaps you had omitted it while we were building things out?
+
+[11]
+now let's switch to the context of a color theorist and graphic designer - what fonts and colors should i use to project leadership, trustworthiness, and professionalism? i would like for my personality to shine through a bit (philosophical, buddhist, young, hungry, industrious, caring, kind, calm)
+
+[12]
+checkout two different branches and apply these updates respectively so i can check
+
+[13]
+i already merged option a into main, let's just focus on applying this change to main for now. also if i remember correctly we have to use the /docs folder for github pages to host the bundled site properly - is that right? if so let's make those updates so it works
+
+[14]
+when i select github actions i am presented the following options: Use a suggested workflow, browse all workflows, or create your own.
+
+GitHub Pages Jekyll
+By GitHub Actions
+
+GitHub Pages Jekyll logo
+Package a Jekyll site with GitHub Pages dependencies preinstalled.
+
+Static HTML
+By GitHub Actions
+
+Static HTML logo
+Deploy static files in a repository without a build.
+
+Workflow details will appear here once your site has been deployed. View workflow runs.
+
+[15]
+nice, this is working now, except the image links are broken - why is that? do they need to be hosted somewhere?
+
+[16]
+export all the prompts i have provided to you in full in a .txt file

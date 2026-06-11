@@ -277,7 +277,7 @@ export default function AboutPage() {
       {/* Resume download */}
       <div>
         <a
-          href="/Patrick_Everman_Resume_Jun.pdf"
+          href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/Patrick_Everman_Resume_Jun.pdf`}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 px-5 py-2.5 bg-accent text-white rounded-lg font-medium hover:bg-accent-dark transition-colors text-sm"
