@@ -27,6 +27,11 @@ export default function Nav() {
             </Link>
           </li>
           <li>
+            <Link href="/writing" className="hover:text-stone-900 transition-colors">
+              Writing
+            </Link>
+          </li>
+          <li>
             <Link href="/contact" className="hover:text-stone-900 transition-colors">
               Contact
             </Link>
@@ -69,6 +74,9 @@ export default function Nav() {
         >
           <Link href="/about" onClick={() => setOpen(false)} className="text-stone-600 hover:text-stone-900">
             About
+          </Link>
+          <Link href="/writing" onClick={() => setOpen(false)} className="text-stone-600 hover:text-stone-900">
+            Writing
           </Link>
           <Link href="/contact" onClick={() => setOpen(false)} className="text-stone-600 hover:text-stone-900">
             Contact
